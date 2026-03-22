@@ -1,0 +1,13 @@
+# Root level ignore
+node_modules/
+.env
+
+# Frontend level ignore
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/build/
+
+# Backend level ignore
+backend/node_modules/
+backend/.env
